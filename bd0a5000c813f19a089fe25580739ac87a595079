@@ -1,0 +1,24 @@
+src/services/reportService.js
+  e58766cbe5e59df7 1-519
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.15",
+  "base_commit_sha": "bd0a5000c813f19a089fe25580739ac87a595079",
+  "prompts": {
+    "e58766cbe5e59df7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "125b967b-63ff-4618-b24c-d7cf50538f52",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "Vivek Reghunath <vivekreghunath@MacBook-Air-von-Vivek.local>",
+      "messages": [],
+      "total_additions": 519,
+      "total_deletions": 0,
+      "accepted_lines": 519,
+      "overriden_lines": 0,
+      "messages_url": "https://usegitai.com/cas/de1d085db3ff0c2c97bd7aa05fbd4b9c396da94d5216232f9cb3f74268cc1650"
+    }
+  }
+}
